@@ -1,0 +1,26 @@
+# Extracted / generated game data (copyrighted assets, large files)
+exports/
+research/raw/
+research/props/
+research/names/
+research/CXXHeaderDump/
+research/loc_en.json
+research/missions.json
+research/levels.json
+research/terrain/
+research/satellite/
+research/cavemesh/
+research/*.log
+tools/mappings/*.usmap
+*.xlsx
+
+# Build output
+tools/exporter/bin/
+tools/exporter/obj/
+
+# Third-party binaries
+third_party/
+Detex.dll
+
+# Python caches
+__pycache__/

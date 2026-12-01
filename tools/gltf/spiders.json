@@ -1,0 +1,84 @@
+[
+  {
+    "mesh": "exports/raw/Empire/Content/Assets/Animalia/Diadem_Spider/Meshes/SK_DiademSpider.glb",
+    "anims": "exports/raw/Empire/Content/Assets/Animalia/Diadem_Spider/Animations",
+    "raw": "exports/raw",
+    "strip": "AS_DiademSpider_",
+    "out": "exports/DiademSpider/DiademSpider.glb",
+    "materials": {
+      "MI_Diadem_Spider": {
+        "base": "T_Diadem_Spider_Base_color",
+        "normal": "T_Diadem_Spider_Normal",
+        "rough": "T_Diadem_Spider_Roughness"
+      },
+      "MI_Diadem_Fur": {
+        "opacity": "HairCard_Bumblebee_Alpha",
+        "normal": "Bumblebee_fur_Normal",
+        "color": [
+          70,
+          52,
+          38
+        ]
+      }
+    }
+  },
+  {
+    "mesh": "exports/raw/Empire/Content/Assets/Animalia/JumpingSpider/Meshes/SK_Salticidae_Spider.glb",
+    "anims": "exports/raw/Empire/Content/Assets/Animalia/JumpingSpider/Animations",
+    "raw": "exports/raw",
+    "strip": "AS_JumpingSpider_",
+    "out": "exports/JumpingSpider/JumpingSpider.glb",
+    "materials": {
+      "M_JumpingSpider_Inst": {
+        "base": "T_Jumping_Spider_2K_basecolor",
+        "normal": "T_Jumping_Spider_2K_normal",
+        "orm": "T_Jumping_Spider_2K_ORM"
+      },
+      "MI_Salticidae_Haircards_Inst": {
+        "base": "Salticidae_hairs_BaseColor",
+        "opacity": "Salticidae_hairs_Opacity",
+        "normal": "Salticidae_hairs_Normal",
+        "rough": "Salticidae_hairs_Roughness"
+      }
+    }
+  },
+  {
+    "mesh": "exports/raw/Empire/Content/Assets/Animalia/Diadem_Spider/Meshes/SM_DiademSpider_Dead.glb",
+    "raw": "exports/raw",
+    "out": "exports/DiademSpider/DiademSpider_Dead.glb",
+    "materials": {
+      "MI_Diadem_Spider": {
+        "base": "T_Diadem_Spider_Base_color",
+        "normal": "T_Diadem_Spider_Normal",
+        "rough": "T_Diadem_Spider_Roughness"
+      },
+      "MI_Diadem_Fur": {
+        "opacity": "HairCard_Bumblebee_Alpha",
+        "normal": "Bumblebee_fur_Normal",
+        "color": [
+          70,
+          52,
+          38
+        ]
+      }
+    }
+  },
+  {
+    "mesh": "exports/raw/Empire/Content/Assets/Animalia/JumpingSpider/Meshes/SM_JumpingSpider_Dead.glb",
+    "raw": "exports/raw",
+    "out": "exports/JumpingSpider/JumpingSpider_Dead.glb",
+    "materials": {
+      "M_JumpingSpider_Inst": {
+        "base": "T_Jumping_Spider_2K_basecolor",
+        "normal": "T_Jumping_Spider_2K_normal",
+        "orm": "T_Jumping_Spider_2K_ORM"
+      },
+      "MI_Salticidae_Haircards_Inst": {
+        "base": "Salticidae_hairs_BaseColor",
+        "opacity": "Salticidae_hairs_Opacity",
+        "normal": "Salticidae_hairs_Normal",
+        "rough": "Salticidae_hairs_Roughness"
+      }
+    }
+  }
+]
